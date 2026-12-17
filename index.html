@@ -1,75 +1,170 @@
 
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>সান্ত সরকার | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="সান্ত সরকারের ব্যক্তিগত Portfolio Website">
+  <title>সান্ত সরকার | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <header>
-        <h1>স্বাগতম আমার Portfolio-তে</h1>
-       
-        <p>আমি সুন্দর ও আধুনিক ওয়েবসাইট তৈরি করি।</p>
-    </header>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">SANT<span>.</span></a>
 
-    <section>
-        <h2>আমার সম্পর্কে</h2>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
 
-        <img src="profile.png" alt="আমার ছবি" class="profile">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-     
-       <h3>সান্ত সরকার</h3>
-
-       <p>
-              আমি HTML, CSS এবং JavaScript দিয়ে ওয়েবসাইট তৈরি করতে শিখছি।
-     </p>
-
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="intro">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>সান্ত সরকার</span></h1>
+        <h2>Creative Web Developer</h2>
+        <p class="hero-text">
+          আমি সুন্দর, আধুনিক এবং Responsive Website তৈরি করতে ভালোবাসি।
+          HTML, CSS এবং JavaScript দিয়ে নতুন কিছু শেখা ও তৈরি করাই আমার লক্ষ্য।
         </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">View My Work</a>
+          <a href="#contact" class="btn outline-btn">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-glow">
+          <img src="profile.png" alt="সান্ত সরকারের ছবি">
+        </div>
+      </div>
     </section>
 
-    <section>
-        <h2>আমার দক্ষতা</h2>
-        <p>HTML</p>
-        <p>CSS</p>
-        <p>JavaScript</p>
-        <p>Canva Design</p>
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+
+      <div class="about-card">
+        <h3>সান্ত সরকার</h3>
+        <p>
+          আমি একজন শিক্ষানবিশ Web Developer।
+          HTML, CSS এবং JavaScript দিয়ে ওয়েবসাইট তৈরি করতে শিখছি।
+          আমি প্রতিনিয়ত নিজের দক্ষতা বাড়ানোর চেষ্টা করছি এবং
+          নতুন নতুন Project তৈরি করতে পছন্দ করি।
+        </p>
+      </div>
     </section>
 
-    <section>
-        <h2>আমার কাজ</h2>
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p>WHAT I CAN DO</p>
+        <h2>My <span>Skills</span></h2>
+      </div>
 
-        <h3>E-commerce Website</h3>
-        <p>আমার তৈরি অনলাইন শপ ওয়েবসাইট।</p>
-       <img src="ecommerce-project.png"
-       alt="E-commerce Website"
-       style="width: 250px; max-width: 100%; border-radius: 10px;">
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML</h3>
+          <p>Website Structure</p>
+        </div>
 
-        <a href="Ecommerce-Project/index.html" target="_blank">
-            <button>View Project</button>
-        </a>
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS</h3>
+          <p>Website Styling</p>
+        </div>
 
-        <h3>Landing Page Design</h3>
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>Interactive Website</p>
+        </div>
 
-        <h3>Portfolio Website</h3>
+        <div class="skill-card">
+          <div class="skill-icon">🖌️</div>
+          <h3>Canva Design</h3>
+          <p>Creative Design</p>
+        </div>
+      </div>
     </section>
 
-    <section>
-        <h2>যোগাযোগ</h2>
-        <p>Email: sadiqfvr@gmail.com</p>
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p>MY RECENT WORK</p>
+        <h2>My <span>Projects</span></h2>
+      </div>
 
-        <a href="mailto:sadiqfvr@gmail.com">
-            <button>আমার সাথে যোগাযোগ করুন</button>
-        </a>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="ecommerce-project.png" alt="E-commerce Website">
+          <div class="project-info">
+            <p class="project-type">WEB DEVELOPMENT</p>
+            <h3>E-commerce Website</h3>
+            <p>আমার তৈরি অনলাইন শপ ওয়েবসাইট।</p>
+            <a href="Ecommerce-Project/index.html" target="_blank" rel="noopener noreferrer" class="project-link">View Project ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card project-placeholder">
+          <div class="placeholder-icon">💻</div>
+          <div class="project-info">
+            <p class="project-type">WEB DESIGN</p>
+            <h3>Landing Page Design</h3>
+            <p>আমার পরবর্তী Website Design Project।</p>
+            <span class="coming-soon">Coming Soon</span>
+          </div>
+        </div>
+
+        <div class="project-card project-placeholder">
+          <div class="placeholder-icon">🚀</div>
+          <div class="project-info">
+            <p class="project-type">PERSONAL WEBSITE</p>
+            <h3>Portfolio Website</h3>
+            <p>আমার নিজের ব্যক্তিগত Portfolio Website।</p>
+            <span class="coming-soon">Live Now</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 সান্ত সরকার</p>
-    </footer>
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p>LET'S CONNECT</p>
+        <h2>Contact <span>Me</span></h2>
+      </div>
 
-    <script src="script.js"></script>
+      <div class="contact-card">
+        <h3>Let's Work Together!</h3>
+        <p>আপনার কোনো প্রশ্ন বা কাজের প্রয়োজন হলে আমাকে ইমেইল করতে পারেন।</p>
+        <p class="email">✉ sadiqfvr@gmail.com</p>
+        <a href="mailto:sadiqfvr@gmail.com" class="btn primary-btn">Send Me an Email</a>
+      </div>
+    </section>
+  </main>
 
+  <footer>
+    <a href="#home" class="footer-logo">SANT<span>.</span></a>
+    <p>© <span id="year">2026</span> সান্ত সরকার. All Rights Reserved.</p>
+    <a href="#home" class="back-top">Back to Top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
