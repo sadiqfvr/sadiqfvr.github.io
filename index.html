@@ -150,12 +150,39 @@
         <h2>Contact <span>Me</span></h2>
       </div>
 
-      <div class="contact-card">
-        <h3>Let's Work Together!</h3>
-        <p>আপনার কোনো প্রশ্ন বা কাজের প্রয়োজন হলে আমাকে ইমেইল করতে পারেন।</p>
-        <p class="email">✉ sadiqfvr@gmail.com</p>
-        <a href="mailto:sadiqfvr@gmail.com" class="btn primary-btn">Send Me an Email</a>
-      </div>
+<div class="contact-card">
+    <h3>Let's Work Together!</h3>
+
+    <p>আপনার কোনো প্রশ্ন বা কাজ থাকলে নিচের ফর্মটি পূরণ করুন।</p>
+
+    <form action="https://formsubmit.co/sadiqfvr@gmail.com"
+          method="POST" class="contact-form">
+
+        <input type="hidden" name="_subject"
+               value="New Portfolio Contact Message">
+
+        <input type="text" name="_honey"
+               style="display:none">
+
+        <label for="name">আপনার নাম</label>
+        <input type="text" id="name" name="name"
+               placeholder="আপনার নাম লিখুন" required>
+
+        <label for="email">আপনার Email</label>
+        <input type="email" id="email" name="email"
+               placeholder="আপনার Email লিখুন" required>
+
+        <label for="message">আপনার মেসেজ</label>
+        <textarea id="message" name="message"
+                  rows="5" placeholder="আপনার মেসেজ লিখুন..."
+                  required></textarea>
+
+        <button type="submit" class="btn primary-btn">
+            Send Message
+        </button>
+    </form>
+    </div>
+      
     </section>
   </main>
 
